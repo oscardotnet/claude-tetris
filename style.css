@@ -150,3 +150,138 @@ kbd {
 #restart-btn:hover {
   background: #9bbdff;
 }
+
+/* ---- Leaderboard ---- */
+.leaderboard-section {
+  border-top: 1px solid #2a2a3a;
+  padding-top: 16px;
+}
+
+#leaderboard-list,
+#overlay-leaderboard {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 12px;
+}
+
+#overlay-leaderboard {
+  width: 100%;
+  max-width: 220px;
+  margin-top: 4px;
+}
+
+#leaderboard-list li,
+#overlay-leaderboard li {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+  color: #ccc;
+  padding: 2px 4px;
+  border-radius: 3px;
+}
+
+#leaderboard-list li .lb-name,
+#overlay-leaderboard li .lb-name {
+  color: #888;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+#leaderboard-list li .lb-score,
+#overlay-leaderboard li .lb-score {
+  color: #7aa2f7;
+  font-weight: 700;
+}
+
+#leaderboard-list li.is-current,
+#overlay-leaderboard li.is-current {
+  background: rgba(122, 162, 247, 0.15);
+  outline: 1px solid #7aa2f7;
+}
+
+#leaderboard-list li.is-current .lb-name,
+#overlay-leaderboard li.is-current .lb-name {
+  color: #7aa2f7;
+}
+
+.leaderboard-empty {
+  color: #555570;
+  font-size: 11px;
+  font-style: italic;
+}
+
+.stats-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.value.small {
+  font-size: 16px;
+}
+
+#save-score-row {
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+
+#save-score-row.hidden {
+  display: none;
+}
+
+#name-input {
+  background: #1a1a25;
+  border: 1px solid #3a3a5a;
+  border-radius: 6px;
+  color: #e0e0e0;
+  padding: 8px 10px;
+  font-size: 13px;
+  font-family: inherit;
+  width: 120px;
+}
+
+#name-input:focus {
+  outline: none;
+  border-color: #7aa2f7;
+}
+
+#save-score-btn {
+  background: #7aa2f7;
+  color: #0f0f17;
+  border: none;
+  border-radius: 6px;
+  padding: 8px 14px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.15s;
+}
+
+#save-score-btn:hover {
+  background: #9bbdff;
+}
+
+#reset-records-btn {
+  margin-top: 4px;
+  background: transparent;
+  color: #888;
+  border: 1px solid #3a3a5a;
+  border-radius: 6px;
+  padding: 8px 12px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  letter-spacing: 0.5px;
+  transition: background 0.15s, color 0.15s;
+}
+
+#reset-records-btn:hover {
+  background: #22222e;
+  color: #ccc;
+}
