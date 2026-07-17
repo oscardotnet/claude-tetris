@@ -96,6 +96,59 @@ kbd {
   color: #aaa;
 }
 
+/* ---- Skin selector ---- */
+#skin-select {
+  background: #1a1a25;
+  color: #e0e0e0;
+  border: 1px solid #2a2a3a;
+  border-radius: 4px;
+  padding: 6px 8px;
+  font-size: 13px;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+#skin-select:focus {
+  outline: 1px solid #7aa2f7;
+}
+
+/* ---- Theme body classes (optional page-chrome polish) ---- */
+body.theme-neon {
+  background: #05050a;
+}
+
+body.theme-neon .value {
+  color: #39ff88;
+  text-shadow: 0 0 6px rgba(57, 255, 136, 0.6);
+}
+
+body.theme-pastel {
+  background: #f4eef7;
+  color: #333;
+}
+
+body.theme-pastel .label {
+  color: #9a8fae;
+}
+
+body.theme-pastel .value {
+  color: #b19cd9;
+}
+
+body.theme-pastel kbd {
+  background: #ece3f3;
+  border-color: #d8c9e8;
+  color: #7a6c8c;
+}
+
+body.theme-pixel {
+  font-family: 'Courier New', Courier, monospace;
+}
+
+body.theme-pixel .value {
+  color: #ffd54f;
+}
+
 /* ---- Overlay ---- */
 .overlay {
   position: absolute;
